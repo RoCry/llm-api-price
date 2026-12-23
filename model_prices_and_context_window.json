@@ -28970,7 +28970,8 @@
     "output_cost_per_token": 5.0001e-07,
     "output_cost_per_token_priority": 8.75e-07,
     "output_dbu_cost_per_token": 7.143e-06,
-    "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true
   },
   "databricks/databricks-glm-5-2": {
     "cache_creation_input_token_cost": 1.4e-06,
@@ -29531,7 +29532,8 @@
     "output_cost_per_token": 5.9997e-07,
     "output_cost_per_token_priority": 1.05e-06,
     "output_dbu_cost_per_token": 8.571e-06,
-    "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true
   },
   "databricks/databricks-gpt-oss-20b": {
     "cache_creation_input_token_cost": 7e-08,
@@ -29551,7 +29553,8 @@
     "output_cost_per_token": 3.0002e-07,
     "output_cost_per_token_priority": 5.25e-07,
     "output_dbu_cost_per_token": 4.285999999999999e-06,
-    "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true
   },
   "databricks/databricks-grok-4-6": {
     "cache_creation_input_token_cost": 1.99998e-06,
@@ -29728,6 +29731,7 @@
     "output_cost_per_token_priority": 2.625e-06,
     "output_dbu_cost_per_token": 2.1429e-05,
     "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true,
     "supports_tool_choice": true
   },
   "databricks/databricks-meta-llama-3-1-8b-instruct": {
@@ -29748,7 +29752,8 @@
     "output_cost_per_token": 4.5003e-07,
     "output_cost_per_token_priority": 7.875e-07,
     "output_dbu_cost_per_token": 6.429000000000001e-06,
-    "source": "https://www.databricks.com/product/pricing/foundation-model-serving"
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true
   },
   "databricks/databricks-meta-llama-3-3-70b-instruct": {
     "cache_creation_input_token_cost": 5.0001e-07,
@@ -29769,6 +29774,7 @@
     "output_cost_per_token_priority": 2.625e-06,
     "output_dbu_cost_per_token": 2.1429e-05,
     "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "supports_logprobs": true,
     "supports_tool_choice": true
   },
   "databricks/databricks-qwen35-122b-a10b": {
@@ -29793,6 +29799,7 @@
       "text"
     ],
     "supports_function_calling": true,
+    "supports_logprobs": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": false,
@@ -29826,6 +29833,7 @@
       "text"
     ],
     "supports_function_calling": true,
+    "supports_logprobs": true,
     "supports_tool_choice": true,
     "supports_vision": false
   },
@@ -153640,6 +153648,7 @@
     "gemini_uses_thinking_level": true,
     "gemini_supports_integer_enums": true,
     "gemini_requires_thought_signature": true,
+    "gemini_max_image_size": "8K",
     "gemini_uses_v1alpha_api": true,
     "gemini_supports_response_json_schema": true
   },
@@ -153789,6 +153798,7 @@
     "gemini_uses_thinking_level": true,
     "gemini_supports_integer_enums": true,
     "gemini_requires_thought_signature": true,
+    "gemini_max_image_size": "8K",
     "gemini_uses_v1alpha_api": true,
     "gemini_supports_response_json_schema": true
   },
@@ -153855,6 +153865,7 @@
     "gemini_uses_thinking_level": true,
     "gemini_supports_integer_enums": true,
     "gemini_requires_thought_signature": true,
+    "gemini_max_image_size": "8K",
     "gemini_uses_v1alpha_api": true,
     "gemini_supports_response_json_schema": true
   },
@@ -158450,5 +158461,52 @@
     "supports_video_input": true,
     "supports_vision": true
   },
-  "last_updated": "2026-12-22T19:05:52.562990+00:00"
+  "fal_ai/ideogram/v4.6/layerize": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "splits a flat image into a background and foreground layers; fal bills $0.001 per unit and reports the unit count in the x-fal-billable-units header, 40 units for the input image (background layer included) plus 30 units for each foreground layer at 1K and 2K, so the number of layers the model returns sets the charge; served through the /fal_ai pass-through route"
+    },
+    "mode": "image_generation",
+    "output_cost_per_billable_unit": 0.001,
+    "source": "https://fal.ai/models/ideogram/v4.6/layerize"
+  },
+  "fal_ai/mirelo-ai/sfx2.1/video-to-video": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "per second of generated stereo audio per sample; mode and endpoint follow fal_ai/mirelo-ai/sfx2.0/video-to-video"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.02,
+    "source": "https://fal.ai/models/mirelo-ai/sfx2.1/video-to-video",
+    "supported_endpoints": [
+      "/v1/videos"
+    ],
+    "supported_modalities": [
+      "text",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
+  "fal_ai/mirelo-ai/sfx2.1/video-to-video/mono": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "per second of generated mono audio per sample; mode and endpoint follow fal_ai/mirelo-ai/sfx2.0/video-to-video"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.015,
+    "source": "https://fal.ai/models/mirelo-ai/sfx2.1/video-to-video/mono",
+    "supported_endpoints": [
+      "/v1/videos"
+    ],
+    "supported_modalities": [
+      "text",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
+  "last_updated": "2026-12-23T00:18:45.728653+00:00"
 }
