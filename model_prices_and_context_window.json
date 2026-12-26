@@ -161089,6 +161089,7 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -161267,6 +161268,7 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -161345,6 +161347,7 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -161579,6 +161582,8 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "none",
+      "low",
+      "medium",
       "high"
     ],
     "supports_vision": true,
@@ -161603,6 +161608,8 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "none",
+      "low",
+      "medium",
       "high"
     ],
     "supports_response_schema": true,
@@ -161687,6 +161694,9 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
       "max"
     ],
     "supports_response_schema": true,
@@ -161715,6 +161725,7 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -166090,5 +166101,5 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
-  "last_updated": "2026-12-26T09:40:45.588648+00:00"
+  "last_updated": "2026-12-26T16:11:40.411990+00:00"
 }
