@@ -17699,7 +17699,6 @@
     "supports_response_schema": true
   },
   "bedrock/ap-south-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 3.18e-06,
@@ -17714,7 +17713,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/ap-south-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3.6e-07,
@@ -18008,7 +18006,6 @@
     "supports_vision": false
   },
   "bedrock/ca-central-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 3.05e-06,
@@ -18023,7 +18020,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/ca-central-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3.5e-07,
@@ -18380,7 +18376,6 @@
     "supports_vision": false
   },
   "bedrock/eu-west-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 2.86e-06,
@@ -18395,7 +18390,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/eu-west-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3.2e-07,
@@ -18478,7 +18472,6 @@
     "supports_vision": false
   },
   "bedrock/eu-west-2/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 3.45e-06,
@@ -18493,7 +18486,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/eu-west-2/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3.9e-07,
@@ -18763,7 +18755,6 @@
     }
   },
   "bedrock/sa-east-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 4.45e-06,
@@ -18778,7 +18769,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/sa-east-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 5e-07,
@@ -19111,7 +19101,6 @@
     "supports_tool_schema_defs": true
   },
   "bedrock/us-east-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 2.65e-06,
@@ -19126,7 +19115,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/us-east-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3e-07,
@@ -19826,7 +19814,6 @@
     }
   },
   "bedrock/us-gov-west-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-05-09",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 2.65e-06,
@@ -19842,7 +19829,6 @@
     "supports_pdf_input": true
   },
   "bedrock/us-gov-west-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-05-09",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 3e-07,
@@ -19858,7 +19844,6 @@
     "supports_pdf_input": true
   },
   "bedrock/us-west-1/meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 2.65e-06,
@@ -19873,7 +19858,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "bedrock/us-west-1/meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3e-07,
@@ -20486,7 +20470,7 @@
     ],
     "deprecation_date": "2027-02-26",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
-    "successor_model": "gpt-live-transcribe",
+    "successor_model": "gpt-transcribe",
     "input_cost_per_second": 0.0001,
     "source": "https://developers.openai.com/api/docs/pricing"
   },
@@ -46645,7 +46629,7 @@
     ],
     "deprecation_date": "2027-02-26",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
-    "successor_model": "gpt-live-transcribe",
+    "successor_model": "gpt-transcribe",
     "input_cost_per_second": 5e-05,
     "source": "https://developers.openai.com/api/docs/pricing"
   },
@@ -46781,7 +46765,7 @@
     ],
     "deprecation_date": "2027-02-26",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
-    "successor_model": "gpt-live-transcribe",
+    "successor_model": "gpt-transcribe",
     "input_cost_per_second": 0.0001,
     "source": "https://developers.openai.com/api/docs/pricing"
   },
@@ -54590,7 +54574,6 @@
     "supports_tool_choice": false
   },
   "meta.llama3-1-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.2e-07,
@@ -54606,7 +54589,6 @@
     "supports_tool_choice": false
   },
   "meta.llama3-1-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 2.2e-07,
@@ -54692,7 +54674,6 @@
     "supports_vision": true
   },
   "meta.llama3-3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.2e-07,
@@ -54708,7 +54689,6 @@
     "supports_tool_choice": false
   },
   "meta.llama3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md",
     "input_cost_per_token": 2.65e-06,
@@ -54723,7 +54703,6 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-70b-instruct.md"
   },
   "meta.llama3-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-meta-llama-3-8b-instruct.md",
     "input_cost_per_token": 3e-07,
@@ -66703,7 +66682,6 @@
     "supports_tool_choice": false
   },
   "us.meta.llama3-1-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.2e-07,
@@ -66719,7 +66697,6 @@
     "supports_tool_choice": false
   },
   "us.meta.llama3-1-8b-instruct-v1:0": {
-    "successor_model": "meta.llama2-13b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 2.2e-07,
@@ -66805,7 +66782,6 @@
     "supports_vision": true
   },
   "us.meta.llama3-3-70b-instruct-v1:0": {
-    "successor_model": "meta.llama2-70b-chat-v1",
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.2e-07,
@@ -72329,7 +72305,7 @@
     ],
     "deprecation_date": "2027-02-26",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
-    "successor_model": "gpt-live-transcribe",
+    "successor_model": "gpt-transcribe",
     "source": "https://developers.openai.com/api/docs/pricing"
   },
   "xai/grok-4.20-multi-agent-beta-0309": {
@@ -77058,7 +77034,7 @@
   "gpt-4o-mini-transcribe-2025-12-15": {
     "deprecation_date": "2027-02-26",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
-    "successor_model": "gpt-live-transcribe",
+    "successor_model": "gpt-transcribe",
     "input_cost_per_audio_token": 3e-06,
     "input_cost_per_second": 5e-05,
     "input_cost_per_token": 1.25e-06,
@@ -78681,6 +78657,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "global.openai.gpt-5.6-sol": {
@@ -78732,6 +78713,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-daybreak-blue-5.6-sol": {
@@ -79140,6 +79126,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "global.openai.gpt-5.6-cyber": {
@@ -79184,6 +79175,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-5.6-terra": {
@@ -79235,6 +79231,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us-gov.openai.gpt-5.6-terra": {
@@ -79337,6 +79338,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-5.6-luna": {
@@ -79388,6 +79394,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us-gov.openai.gpt-5.6-luna": {
@@ -79483,6 +79494,11 @@
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us-gov.openai.gpt-5.4": {
@@ -79566,6 +79582,11 @@
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-5.5": {
@@ -79610,6 +79631,11 @@
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "global.openai.gpt-5.5": {
@@ -79654,6 +79680,11 @@
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "global.openai.gpt-5.6-luna": {
@@ -79705,6 +79736,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "bedrock_mantle/openai.gpt-6-astra": {
@@ -79912,6 +79948,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-6-sol": {
@@ -79965,6 +80006,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "us.openai.gpt-6-luna": {
@@ -80018,6 +80064,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "global.openai.gpt-6-astra": {
@@ -80079,6 +80130,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "bedrock/gpt-astra-latest": {
@@ -80181,6 +80237,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "openai.gpt-6-luna": {
@@ -80280,6 +80341,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "bedrock/gpt-luna-latest": {
@@ -102326,6 +102392,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "bedrock/gpt-sol-latest": {
@@ -102445,6 +102516,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "vertex_ai/gemini-3.8-flash-tts": {
@@ -106390,6 +106466,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "bedrock/gpt-terra-latest": {
@@ -106446,6 +106527,11 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
     }
   },
   "baseten/decision-models/baseten-elephant-9b-latest": {
@@ -106708,6 +106794,30 @@
       "max"
     ]
   },
+  "oathbreaker/oathbreaker-muse-glimmer-1.5": {
+    "cache_read_input_token_cost": 2e-08,
+    "input_cost_per_token": 1.6e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 20480,
+    "mode": "chat",
+    "output_cost_per_token": 4.8e-07,
+    "source": "https://oathbreaker.ai/models/muse-glimmer-1-5-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
   "refuseless/glm-5.3-abliterated": {
     "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1e-06,
@@ -106932,7 +107042,13 @@
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "use_openai_responses_path": true
+    "use_openai_responses_path": true,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "bedrock_mantle/openai.gpt-6.2-astra": {
     "cache_creation_input_token_cost": 1.1e-05,
@@ -106992,7 +107108,13 @@
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "use_openai_responses_path": true
+    "use_openai_responses_path": true,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "clf_ai_gateway/glm-5.3": {
     "metadata": {
@@ -109697,6 +109819,19 @@
     "supports_response_schema": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true
+  },
+  "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "max_input_tokens": 1048576,
+    "input_cost_per_token": 3e-07,
+    "cache_read_input_token_cost": 6e-09,
+    "output_cost_per_token": 1.2e-06,
+    "litellm_provider": "nebius",
+    "mode": "chat",
+    "supports_vision": true,
+    "supports_reasoning": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "source": "https://tokenfactory.nebius.com/api/public/models_info"
   },
   "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "max_input_tokens": 1048576,
@@ -132662,7 +132797,13 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
-    }
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "global.openai.gpt-6.2-sol": {
     "bedrock_converse_min_max_tokens": 16,
@@ -132714,7 +132855,13 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
-    }
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "us.openai.gpt-6.2-astra": {
     "bedrock_converse_min_max_tokens": 16,
@@ -132788,7 +132935,13 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
-    }
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "us.openai.gpt-6.2-sol": {
     "bedrock_converse_min_max_tokens": 16,
@@ -132840,7 +132993,13 @@
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
       "supports_runtime_chat_completions_response_format": true
-    }
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "openai.gpt-6.2-astra": {
     "bedrock_converse_min_max_tokens": 16,
@@ -157527,7 +157686,13 @@
     "supports_sampling_params": false,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_xhigh_reasoning_effort": true
+    "supports_xhigh_reasoning_effort": true,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "us.openai.gpt-6.3-astra": {
     "bedrock_converse_reasoning_signer": "oai",
@@ -157579,7 +157744,13 @@
     "supports_sampling_params": false,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_xhigh_reasoning_effort": true
+    "supports_xhigh_reasoning_effort": true,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "chatgpt/gpt-6.3-astra": {
     "litellm_provider": "chatgpt",
@@ -158073,7 +158244,13 @@
     "supports_tool_choice": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "use_openai_responses_path": true
+    "use_openai_responses_path": true,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.012,
+      "search_context_size_low": 0.012,
+      "search_context_size_medium": 0.012
+    },
+    "supports_web_search": true
   },
   "runwayml/kling_4_5": {
     "litellm_provider": "runwayml",
@@ -167025,5 +167202,59 @@
     "output_cost_per_billable_unit": 0.006,
     "source": "https://fal.ai/models/speridlabs/mundus-pro"
   },
-  "last_updated": "2026-12-31T02:23:16.922634+00:00"
+  "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex": {
+    "cache_read_input_token_cost": 1e-07,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex": {
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot": {
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "last_updated": "2026-12-31T10:30:05.711422+00:00"
 }
